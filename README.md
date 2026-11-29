@@ -8,7 +8,7 @@ Minimal Cloudflare Workers template (TypeScript, oxlint, oxfmt).
 - `justfile` – `dev`, `fmt`, `lint`, `typecheck`, `test`, `deploy`
 - `.github/` – CI
 
-Requires Node.js 22.18+. Config is `cloudflare.config.ts` (the [`cf` CLI](https://developers.cloudflare.com/cf/projects/cloudflare-config/) format), not `wrangler.jsonc`. Binding types are generated into `.cloudflare/types` (gitignored); `npm run typecheck` regenerates them. Re-run after changing bindings in the config.
+Requires Node.js 22.18+. Config is `cloudflare.config.ts` (the [`cf` CLI](https://developers.cloudflare.com/cf/projects/cloudflare-config/) format), not `wrangler.jsonc`. Binding types are generated into `.cloudflare/types` (gitignored); `pnpm run typecheck` regenerates them. Re-run after changing bindings in the config.
 
 `cf` and `@cloudflare/vite-plugin` are on beta releases, which is what supports `cloudflare.config.ts`.
 
