@@ -2,19 +2,19 @@ default:
     @just --list
 
 dev:
-    npm run dev
+    pnpm run dev
 
 fmt:
-    npm run fmt
+    pnpm run fmt
 
 lint:
-    npm run lint
+    pnpm run lint
 
 test:
-    npm test
+    pnpm test
 
 typecheck:
-    npm run typecheck
+    pnpm run typecheck
 
 deploy:
-    npm run deploy
+    pnpm run deploy
